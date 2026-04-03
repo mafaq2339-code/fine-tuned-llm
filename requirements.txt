@@ -1,0 +1,11 @@
+torch
+transformers
+datasets
+peft
+trl
+bitsandbytes
+accelerate
+sentencepiece
+scipy
+pandas
+jupyter
